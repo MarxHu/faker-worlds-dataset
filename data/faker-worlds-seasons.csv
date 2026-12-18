@@ -1,0 +1,12 @@
+year,team,deepest_stage,tournament_result,archived_series_wins,archived_series_losses,archived_games,archived_game_wins,archived_game_losses,top_champions
+2013,SK Telecom T1,Final,Champion,10,1,18,15,3,"[{""champion"": ""Ahri"", ""games"": 6}, {""champion"": ""Gragas"", ""games"": 4}, {""champion"": ""Orianna"", ""games"": 3}]"
+2015,SK Telecom T1,Final,Champion,7,0,12,11,1,"[{""champion"": ""Ryze"", ""games"": 5}, {""champion"": ""Lulu"", ""games"": 3}, {""champion"": ""Kassadin"", ""games"": 2}]"
+2016,SK Telecom T1,Final,Champion,8,1,20,14,6,"[{""champion"": ""Orianna"", ""games"": 6}, {""champion"": ""Viktor"", ""games"": 4}, {""champion"": ""Cassiopeia"", ""games"": 2}]"
+2017,SK Telecom T1,Final,Runner-up,7,2,19,11,8,"[{""champion"": ""Galio"", ""games"": 6}, {""champion"": ""Cassiopeia"", ""games"": 2}, {""champion"": ""Fizz"", ""games"": 2}]"
+2019,SK Telecom T1,Semifinal,Semifinalist,6,2,14,9,5,"[{""champion"": ""Ryze"", ""games"": 3}, {""champion"": ""Akali"", ""games"": 2}, {""champion"": ""Tristana"", ""games"": 2}]"
+2021,T1,Semifinal,Semifinalist,6,2,14,10,4,"[{""champion"": ""Lissandra"", ""games"": 3}, {""champion"": ""Ryze"", ""games"": 3}, {""champion"": ""Twisted Fate"", ""games"": 3}]"
+2022,T1,Final,Runner-up,7,2,18,13,5,"[{""champion"": ""Akali"", ""games"": 5}, {""champion"": ""Viktor"", ""games"": 4}, {""champion"": ""Azir"", ""games"": 3}]"
+2023,T1,Final,Champion,6,1,15,13,2,"[{""champion"": ""Azir"", ""games"": 5}, {""champion"": ""Orianna"", ""games"": 5}, {""champion"": ""Sylas"", ""games"": 3}]"
+2024,T1,Final,Champion,6,1,17,13,4,"[{""champion"": ""Sylas"", ""games"": 6}, {""champion"": ""Ahri"", ""games"": 4}, {""champion"": ""Yone"", ""games"": 3}]"
+2025,T1,Final,Champion,7,2,24,17,7,"[{""champion"": ""Taliyah"", ""games"": 5}, {""champion"": ""Anivia"", ""games"": 2}, {""champion"": ""Galio"", ""games"": 2}]"
+2026,T1,Semifinal,Semifinalist,4,2,13,8,5,"[{""champion"": ""Syndra"", ""games"": 2}, {""champion"": ""Ahri"", ""games"": 1}, {""champion"": ""Akali"", ""games"": 1}]"

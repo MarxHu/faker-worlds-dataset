@@ -1,0 +1,6500 @@
+[
+  {
+    "id": "2026-semifinals-2",
+    "year": 2026,
+    "date": "2026-11-08",
+    "stage": "Semifinal",
+    "team": "T1",
+    "opponent": "Bilibili Gaming",
+    "score": [
+      1,
+      3
+    ],
+    "bestOf": 5,
+    "venue": "Credit Union of Texas Event Center",
+    "city": "Allen, Texas",
+    "games": [
+      {
+        "id": "2026-semifinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Locke",
+        "duration": "30:25",
+        "winner": "Bilibili Gaming",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "Xun",
+          "Knight",
+          "Viper",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=IpiQSz1RLkQ",
+          "startSeconds": 172,
+          "endSeconds": 2541,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-semifinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Syndra",
+        "duration": "32:15",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "Xun",
+          "Knight",
+          "Viper",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=IpiQSz1RLkQ",
+          "startSeconds": 2541,
+          "endSeconds": 4982,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-semifinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Ahri",
+        "duration": "36:58",
+        "winner": "Bilibili Gaming",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "Xun",
+          "Knight",
+          "Viper",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=IpiQSz1RLkQ",
+          "startSeconds": 4982,
+          "endSeconds": 7677,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-semifinals-2-g4",
+        "number": 4,
+        "fakerChampion": "Akali",
+        "duration": "37:47",
+        "winner": "Bilibili Gaming",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "Xun",
+          "Knight",
+          "Viper",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=IpiQSz1RLkQ",
+          "startSeconds": 7677,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-quarterfinals-4",
+    "year": 2026,
+    "date": "2026-11-06",
+    "stage": "Quarterfinal",
+    "team": "T1",
+    "opponent": "Karmine Corp",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "Credit Union of Texas Event Center",
+    "city": "Allen, Texas",
+    "games": [
+      {
+        "id": "2026-quarterfinals-4-g1",
+        "number": 1,
+        "fakerChampion": "Viktor",
+        "duration": "35:39",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Canna",
+          "Yike",
+          "kyeahoo",
+          "Caliste",
+          "Busio"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=h1sfN6m778U",
+          "startSeconds": 0,
+          "endSeconds": 2581,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-quarterfinals-4-g2",
+        "number": 2,
+        "fakerChampion": "Cassiopeia",
+        "duration": "29:42",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Canna",
+          "Yike",
+          "kyeahoo",
+          "Caliste",
+          "Busio"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=h1sfN6m778U",
+          "startSeconds": 2581,
+          "endSeconds": 5163,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-quarterfinals-4-g3",
+        "number": 3,
+        "fakerChampion": "Taliyah",
+        "duration": "36:44",
+        "winner": "Karmine Corp",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Canna",
+          "Yike",
+          "kyeahoo",
+          "Caliste",
+          "Busio"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=h1sfN6m778U",
+          "startSeconds": 5163,
+          "endSeconds": 8075,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-quarterfinals-4-g4",
+        "number": 4,
+        "fakerChampion": "Annie",
+        "duration": "35:15",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Canna",
+          "Yike",
+          "kyeahoo",
+          "Caliste",
+          "Busio"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=h1sfN6m778U",
+          "startSeconds": 8075,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-round-4-1",
+    "year": 2026,
+    "date": "2026-10-28",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Movistar KOI",
+    "score": [
+      2,
+      0
+    ],
+    "bestOf": 3,
+    "venue": "Credit Union of Texas Event Center",
+    "city": "Allen, Texas",
+    "games": [
+      {
+        "id": "2026-round-4-1-g1",
+        "number": 1,
+        "fakerChampion": "Syndra",
+        "duration": "40:00",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Myrwn",
+          "Elyoya",
+          "Jojopyun",
+          "Supa",
+          "Alvaro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=qjfQ0J0jKJo",
+          "startSeconds": 136,
+          "endSeconds": 3044,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2026-round-4-1-g2",
+        "number": 2,
+        "fakerChampion": "Orianna",
+        "duration": "25:43",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Myrwn",
+          "Elyoya",
+          "Jojopyun",
+          "Supa",
+          "Alvaro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=qjfQ0J0jKJo",
+          "startSeconds": 3044,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-round-3-5",
+    "year": 2026,
+    "date": "2026-10-26",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "CTBC Flying Oyster",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Credit Union of Texas Event Center",
+    "city": "Allen, Texas",
+    "games": [
+      {
+        "id": "2026-round-3-5-g1",
+        "number": 1,
+        "fakerChampion": "Galio",
+        "duration": "27:23",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Rest",
+          "Shad0w",
+          "POUT",
+          "Doggo",
+          "Kino"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=cmct78Iytg8",
+          "startSeconds": 125,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-round-2-7",
+    "year": 2026,
+    "date": "2026-10-24",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Dplus Kia",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Credit Union of Texas Event Center",
+    "city": "Allen, Texas",
+    "games": [
+      {
+        "id": "2026-round-2-7-g1",
+        "number": 1,
+        "fakerChampion": "Anivia",
+        "duration": "41:31",
+        "winner": "Dplus Kia",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Siwoo",
+          "Lucid",
+          "ShowMaker",
+          "Smash",
+          "Career"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=5wzTe_UxiU8",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2026-round-1-7",
+    "year": 2026,
+    "date": "2026-10-23",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "LØS",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Credit Union of Texas Event Center",
+    "city": "Allen, Texas",
+    "games": [
+      {
+        "id": "2026-round-1-7-g1",
+        "number": 1,
+        "fakerChampion": "LeBlanc",
+        "duration": "24:26",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Peyz",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Zest",
+          "Curse",
+          "Feisty",
+          "Duduhh",
+          "Ackerman"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=VzymjkPh5wk",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-finals-1",
+    "year": 2025,
+    "date": "2025-11-09",
+    "stage": "Final",
+    "team": "T1",
+    "opponent": "KT Rolster",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Dong’an Lake Sports Park Multifunctional Gymnasium",
+    "city": "Chengdu",
+    "games": [
+      {
+        "id": "2025-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Taliyah",
+        "duration": "36:10",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "PerfecT",
+          "Cuzz",
+          "Bdd",
+          "deokdam",
+          "Peter"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=sfVFGFfec64",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Sylas",
+        "duration": "42:32",
+        "winner": "KT Rolster",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "PerfecT",
+          "Cuzz",
+          "Bdd",
+          "deokdam",
+          "Peter"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=2ZldH1dHIjQ",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Viktor",
+        "duration": "36:52",
+        "winner": "KT Rolster",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "PerfecT",
+          "Cuzz",
+          "Bdd",
+          "deokdam",
+          "Peter"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=RG8c8OqnvVg",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-finals-1-g4",
+        "number": 4,
+        "fakerChampion": "Anivia",
+        "duration": "29:40",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "PerfecT",
+          "Cuzz",
+          "Bdd",
+          "deokdam",
+          "Peter"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=l47xGNAvX4M",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-finals-1-g5",
+        "number": 5,
+        "fakerChampion": "Galio",
+        "duration": "36:47",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "PerfecT",
+          "Cuzz",
+          "Bdd",
+          "deokdam",
+          "Peter"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=AXp6hL8MuDE",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-semifinals-2",
+    "year": 2025,
+    "date": "2025-11-02",
+    "stage": "Semifinal",
+    "team": "T1",
+    "opponent": "Top Esports",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Mercedes-Benz Arena",
+    "city": "Shanghai",
+    "games": [
+      {
+        "id": "2025-semifinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "30:12",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Creme",
+          "JackeyLove",
+          "Hang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=pGgNECY1iJM",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-semifinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Galio",
+        "duration": "27:10",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Creme",
+          "JackeyLove",
+          "Hang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=NXX7X3PoE60",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-semifinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Mel",
+        "duration": "28:55",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Creme",
+          "JackeyLove",
+          "Hang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=9xw1Mz1L5Uk",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-quarterfinals-4",
+    "year": 2025,
+    "date": "2025-10-31",
+    "stage": "Quarterfinal",
+    "team": "T1",
+    "opponent": "Anyone's Legend",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Mercedes-Benz Arena",
+    "city": "Shanghai",
+    "games": [
+      {
+        "id": "2025-quarterfinals-4-g1",
+        "number": 1,
+        "fakerChampion": "Taliyah",
+        "duration": "36:02",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "Tarzan",
+          "Shanks",
+          "Hope",
+          "Kael"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=tCJA61nFXHA",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-quarterfinals-4-g2",
+        "number": 2,
+        "fakerChampion": "Anivia",
+        "duration": "31:33",
+        "winner": "Anyone's Legend",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "Tarzan",
+          "Shanks",
+          "Hope",
+          "Kael"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=YRnRL_q1XQg",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-quarterfinals-4-g3",
+        "number": 3,
+        "fakerChampion": "Sylas",
+        "duration": "38:07",
+        "winner": "Anyone's Legend",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "Tarzan",
+          "Shanks",
+          "Hope",
+          "Kael"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=IFbTfJh8R3o",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-quarterfinals-4-g4",
+        "number": 4,
+        "fakerChampion": "Viktor",
+        "duration": "36:32",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "Tarzan",
+          "Shanks",
+          "Hope",
+          "Kael"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=zvALENbYZjU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-quarterfinals-4-g5",
+        "number": 5,
+        "fakerChampion": "Mel",
+        "duration": "35:15",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "Tarzan",
+          "Shanks",
+          "Hope",
+          "Kael"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=dVw8MykeXuk",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-round-5-3",
+    "year": 2025,
+    "date": "2025-10-25",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Movistar KOI",
+    "score": [
+      2,
+      0
+    ],
+    "bestOf": 3,
+    "venue": "Beijing Smart Esports Center",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2025-round-5-3-g1",
+        "number": 1,
+        "fakerChampion": "Azir",
+        "duration": "32:54",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Myrwn",
+          "Elyoya",
+          "Jojopyun",
+          "Supa",
+          "Alvaro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=QhKKq1S9TmQ",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-round-5-3-g2",
+        "number": 2,
+        "fakerChampion": "Ryze",
+        "duration": "41:19",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Myrwn",
+          "Elyoya",
+          "Jojopyun",
+          "Supa",
+          "Alvaro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=bsWZO4znz1E",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-round-4-6",
+    "year": 2025,
+    "date": "2025-10-24",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "100 Thieves",
+    "score": [
+      2,
+      0
+    ],
+    "bestOf": 3,
+    "venue": "Beijing Smart Esports Center",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2025-round-4-6-g1",
+        "number": 1,
+        "fakerChampion": "Taliyah",
+        "duration": "41:35",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Dhokla",
+          "River",
+          "Quid",
+          "FBI",
+          "Eyla"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=YSt1PEMDuho",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-round-4-6-g2",
+        "number": 2,
+        "fakerChampion": "Orianna",
+        "duration": "30:01",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Dhokla",
+          "River",
+          "Quid",
+          "FBI",
+          "Eyla"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=l_LzxGAHyIs",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-round-3-4",
+    "year": 2025,
+    "date": "2025-10-18",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Gen.G",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Beijing Smart Esports Center",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2025-round-3-4-g1",
+        "number": 1,
+        "fakerChampion": "Aurora",
+        "duration": "27:43",
+        "winner": "Gen.G",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kiin",
+          "Canyon",
+          "Chovy",
+          "Ruler",
+          "Duro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=jaAldAYENU0",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-round-2-5",
+    "year": 2025,
+    "date": "2025-10-16",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "CTBC Flying Oyster",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Beijing Smart Esports Center",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2025-round-2-5-g1",
+        "number": 1,
+        "fakerChampion": "Cassiopeia",
+        "duration": "32:22",
+        "winner": "CTBC Flying Oyster",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Driver",
+          "JunJia",
+          "HongQ",
+          "Doggo",
+          "Kaiwing"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=GDlJMPvV8LU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-round-1-5",
+    "year": 2025,
+    "date": "2025-10-15",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "FlyQuest",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Beijing Smart Esports Center",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2025-round-1-5-g1",
+        "number": 1,
+        "fakerChampion": "Taliyah",
+        "duration": "34:26",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bwipo",
+          "Inspired",
+          "Quad",
+          "Massu",
+          "Busio"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=6wj8x1ySMzU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2025-play-in-1",
+    "year": 2025,
+    "date": "2025-10-14",
+    "stage": "Play-in",
+    "team": "T1",
+    "opponent": "Invictus Gaming",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "Beijing Smart Esports Center",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2025-play-in-1-g1",
+        "number": 1,
+        "fakerChampion": "Taliyah",
+        "duration": "34:21",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Wei",
+          "Rookie",
+          "GALA",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=bAwqhKHo7RE",
+          "startSeconds": 2,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-play-in-1-g2",
+        "number": 2,
+        "fakerChampion": "Akali",
+        "duration": "37:39",
+        "winner": "Invictus Gaming",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Wei",
+          "Rookie",
+          "GALA",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=lUtentM1iwA",
+          "startSeconds": 4,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-play-in-1-g3",
+        "number": 3,
+        "fakerChampion": "Annie",
+        "duration": "35:26",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Wei",
+          "Rookie",
+          "GALA",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Nn4a_IPfgBo",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2025-play-in-1-g4",
+        "number": 4,
+        "fakerChampion": "LeBlanc",
+        "duration": "27:03",
+        "winner": "T1",
+        "teamRoster": [
+          "Doran",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Wei",
+          "Rookie",
+          "GALA",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=laYAlhoMGPM",
+          "startSeconds": 52,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-finals-1",
+    "year": 2024,
+    "date": "2024-11-02",
+    "stage": "Final",
+    "team": "T1",
+    "opponent": "Bilibili Gaming",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "The O2",
+    "city": "London",
+    "games": [
+      {
+        "id": "2024-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Yone",
+        "duration": "27:09",
+        "winner": "Bilibili Gaming",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "knight",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Bzjmapt3wbU",
+          "startSeconds": 5366,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Sylas",
+        "duration": "27:25",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "knight",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=vbC6HkpoTCs",
+          "startSeconds": 728,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Sylas",
+        "duration": "27:35",
+        "winner": "Bilibili Gaming",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "knight",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=U2J78TroR4U",
+          "startSeconds": 388,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-finals-1-g4",
+        "number": 4,
+        "fakerChampion": "Sylas",
+        "duration": "31:42",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "knight",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=8vZPzRYFjeg",
+          "startSeconds": 464,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-finals-1-g5",
+        "number": 5,
+        "fakerChampion": "Galio",
+        "duration": "32:14",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "knight",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=iARmbtE5-Fw",
+          "startSeconds": 511,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-semifinals-2",
+    "year": 2024,
+    "date": "2024-10-27",
+    "stage": "Semifinal",
+    "team": "T1",
+    "opponent": "Gen.G",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "adidas arena",
+    "city": "Paris",
+    "games": [
+      {
+        "id": "2024-semifinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Yone",
+        "duration": "30:02",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kiin",
+          "Canyon",
+          "Chovy",
+          "Peyz",
+          "Lehends"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=VTncoaMxGMY",
+          "startSeconds": 2523,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-semifinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Sylas",
+        "duration": "27:43",
+        "winner": "Gen.G",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kiin",
+          "Canyon",
+          "Chovy",
+          "Peyz",
+          "Lehends"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=o3B5sW2Wr6k",
+          "startSeconds": 426,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-semifinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Akali",
+        "duration": "31:45",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kiin",
+          "Canyon",
+          "Chovy",
+          "Peyz",
+          "Lehends"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=ylzFV5N5DHM",
+          "startSeconds": 417,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-semifinals-2-g4",
+        "number": 4,
+        "fakerChampion": "Ahri",
+        "duration": "33:31",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kiin",
+          "Canyon",
+          "Chovy",
+          "Peyz",
+          "Lehends"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=OZj8C3jbRlY",
+          "startSeconds": 484,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-quarterfinals-3",
+    "year": 2024,
+    "date": "2024-10-19",
+    "stage": "Quarterfinal",
+    "team": "T1",
+    "opponent": "Top Esports",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "adidas arena",
+    "city": "Paris",
+    "games": [
+      {
+        "id": "2024-quarterfinals-3-g1",
+        "number": 1,
+        "fakerChampion": "Sylas",
+        "duration": "31:57",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Tian",
+          "Creme",
+          "JackeyLove",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=I80CHixcUCo",
+          "startSeconds": 2362,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-quarterfinals-3-g2",
+        "number": 2,
+        "fakerChampion": "Ahri",
+        "duration": "33:45",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Tian",
+          "Creme",
+          "JackeyLove",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=nk4B5N4BabM",
+          "startSeconds": 442,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-quarterfinals-3-g3",
+        "number": 3,
+        "fakerChampion": "Galio",
+        "duration": "37:28",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Tian",
+          "Creme",
+          "JackeyLove",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=e1UGb4TkuRk",
+          "startSeconds": 416,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-round-4-3",
+    "year": 2024,
+    "date": "2024-10-11",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "G2 Esports",
+    "score": [
+      2,
+      0
+    ],
+    "bestOf": 3,
+    "venue": "Riot Games Arena",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2024-round-4-3-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "28:09",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "BrokenBlade",
+          "Yike",
+          "Caps",
+          "Hans Sama",
+          "Mikyx"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Pc9r3IpLrYc",
+          "startSeconds": 1241,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2024-round-4-3-g2",
+        "number": 2,
+        "fakerChampion": "Ahri",
+        "duration": "41:44",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "BrokenBlade",
+          "Yike",
+          "Caps",
+          "Hans Sama",
+          "Mikyx"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=vDpMRubYvyg",
+          "startSeconds": 416,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-round-3-4",
+    "year": 2024,
+    "date": "2024-10-06",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Bilibili Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Riot Games Arena",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2024-round-3-4-g1",
+        "number": 1,
+        "fakerChampion": "Sylas",
+        "duration": "34:09",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "Wei",
+          "knight",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=RevdgcLhf4s",
+          "startSeconds": 542,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-round-2-5",
+    "year": 2024,
+    "date": "2024-10-04",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "paiN Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Riot Games Arena",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2024-round-2-5-g1",
+        "number": 1,
+        "fakerChampion": "Yone",
+        "duration": "25:03",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Wizer",
+          "CarioK",
+          "dyNquedo",
+          "TitaN",
+          "Kuri"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=cm1NfgONyUM",
+          "startSeconds": 315,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2024-round-1-2",
+    "year": 2024,
+    "date": "2024-10-03",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Top Esports",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Riot Games Arena",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2024-round-1-2-g1",
+        "number": 1,
+        "fakerChampion": "Neeko",
+        "duration": "30:35",
+        "winner": "Top Esports",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Tian",
+          "Creme",
+          "JackeyLove",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=hoegVShW890",
+          "startSeconds": 1688,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-finals-1",
+    "year": 2023,
+    "date": "2023-11-19",
+    "stage": "Final",
+    "team": "T1",
+    "opponent": "Weibo Gaming",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Gocheok Sky Dome",
+    "city": "Seoul",
+    "games": [
+      {
+        "id": "2023-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "30:32",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Weiwei",
+          "Xiaohu",
+          "Light",
+          "Crisp"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=9cpmMA-fPRI",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Sylas",
+        "duration": "29:58",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Weiwei",
+          "Xiaohu",
+          "Light",
+          "Crisp"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=thRl3AIaPek",
+          "startSeconds": 6,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Akali",
+        "duration": "25:48",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "TheShy",
+          "Weiwei",
+          "Xiaohu",
+          "Light",
+          "Crisp"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=LmD_ShTbIq0",
+          "startSeconds": 392,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-semifinals-2",
+    "year": 2023,
+    "date": "2023-11-12",
+    "stage": "Semifinal",
+    "team": "T1",
+    "opponent": "JD Gaming",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "Sajik Indoor Gymnasium",
+    "city": "Busan",
+    "games": [
+      {
+        "id": "2023-semifinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "24:51",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "knight",
+          "Ruler",
+          "MISSING"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=GoizH1Cfuuo",
+          "startSeconds": 2502,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-semifinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Azir",
+        "duration": "38:00",
+        "winner": "JD Gaming",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "knight",
+          "Ruler",
+          "MISSING"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=B5X6es4qwfo",
+          "startSeconds": 73,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-semifinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Azir",
+        "duration": "30:43",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "knight",
+          "Ruler",
+          "MISSING"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=B8Gj5SSZjGY",
+          "startSeconds": 334,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-semifinals-2-g4",
+        "number": 4,
+        "fakerChampion": "Azir",
+        "duration": "31:25",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "knight",
+          "Ruler",
+          "MISSING"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=yV8NwMgqcD4",
+          "startSeconds": 452,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-quarterfinals-4",
+    "year": 2023,
+    "date": "2023-11-05",
+    "stage": "Quarterfinal",
+    "team": "T1",
+    "opponent": "LNG Esports",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Sajik Indoor Gymnasium",
+    "city": "Busan",
+    "games": [
+      {
+        "id": "2023-quarterfinals-4-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "26:38",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Zika",
+          "Tarzan",
+          "Scout",
+          "GALA",
+          "Hang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=_SleVWB1dLA",
+          "startSeconds": 2245,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-quarterfinals-4-g2",
+        "number": 2,
+        "fakerChampion": "Sylas",
+        "duration": "31:40",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Zika",
+          "Tarzan",
+          "Scout",
+          "GALA",
+          "Hang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=U91omlVkTzs",
+          "startSeconds": 77,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-quarterfinals-4-g3",
+        "number": 3,
+        "fakerChampion": "Azir",
+        "duration": "26:19",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Zika",
+          "Tarzan",
+          "Scout",
+          "GALA",
+          "Hang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=I8DcHjbKcII",
+          "startSeconds": 325,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-round-4-6",
+    "year": 2023,
+    "date": "2023-10-28",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Bilibili Gaming",
+    "score": [
+      2,
+      0
+    ],
+    "bestOf": 3,
+    "venue": "KBS Arena",
+    "city": "Seoul",
+    "games": [
+      {
+        "id": "2023-round-4-6-g1",
+        "number": 1,
+        "fakerChampion": "Azir",
+        "duration": "28:45",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "Yagao",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=fwxBtybyXx4",
+          "startSeconds": 46,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2023-round-4-6-g2",
+        "number": 2,
+        "fakerChampion": "Orianna",
+        "duration": "31:02",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Bin",
+          "XUN",
+          "Yagao",
+          "Elk",
+          "ON"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=67YM3J3e7G8",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-round-3-3",
+    "year": 2023,
+    "date": "2023-10-22",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "KBS Arena",
+    "city": "Seoul",
+    "games": [
+      {
+        "id": "2023-round-3-3-g1",
+        "number": 1,
+        "fakerChampion": "Sylas",
+        "duration": "22:26",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Fudge",
+          "Blaber",
+          "EMENES",
+          "Berserker",
+          "Zven"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=HlW0VhRNI2g",
+          "startSeconds": 1218,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-round-2-5",
+    "year": 2023,
+    "date": "2023-10-20",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Gen.G",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "KBS Arena",
+    "city": "Seoul",
+    "games": [
+      {
+        "id": "2023-round-2-5-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "29:42",
+        "winner": "Gen.G",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Doran",
+          "Peanut",
+          "Chovy",
+          "Peyz",
+          "Delight"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=XDi52LdKY-M",
+          "startSeconds": 475,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2023-round-1-1",
+    "year": 2023,
+    "date": "2023-10-19",
+    "stage": "Swiss stage",
+    "team": "T1",
+    "opponent": "Team Liquid",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "KBS Arena",
+    "city": "Seoul",
+    "games": [
+      {
+        "id": "2023-round-1-1-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "36:29",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Summit",
+          "Pyosik",
+          "APA",
+          "Yeon",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=gi3A5Nfisr4",
+          "startSeconds": 1490,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-finals-1",
+    "year": 2022,
+    "date": "2022-11-05",
+    "stage": "Final",
+    "team": "T1",
+    "opponent": "DRX",
+    "score": [
+      2,
+      3
+    ],
+    "bestOf": 5,
+    "venue": "Chase Center",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2022-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Azir",
+        "duration": "31:11",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kingen",
+          "Pyosik",
+          "Zeka",
+          "Deft",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=72SGbK1u8SE",
+          "startSeconds": 1124,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Viktor",
+        "duration": "46:12",
+        "winner": "DRX",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kingen",
+          "Pyosik",
+          "Zeka",
+          "Deft",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=I6vigQfEwmg",
+          "startSeconds": 92,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Azir",
+        "duration": "32:12",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kingen",
+          "Pyosik",
+          "Zeka",
+          "Deft",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=uyeVQ2u3tVY",
+          "startSeconds": 105,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-finals-1-g4",
+        "number": 4,
+        "fakerChampion": "Akali",
+        "duration": "28:45",
+        "winner": "DRX",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kingen",
+          "Pyosik",
+          "Zeka",
+          "Deft",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=t8Mv6oIBfAs",
+          "startSeconds": 43,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-finals-1-g5",
+        "number": 5,
+        "fakerChampion": "Viktor",
+        "duration": "42:09",
+        "winner": "DRX",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Kingen",
+          "Pyosik",
+          "Zeka",
+          "Deft",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=TzsCRtzIhDE",
+          "startSeconds": 618,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-semifinals-1",
+    "year": 2022,
+    "date": "2022-10-29",
+    "stage": "Semifinal",
+    "team": "T1",
+    "opponent": "JD Gaming",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "State Farm Arena",
+    "city": "Atlanta",
+    "games": [
+      {
+        "id": "2022-semifinals-1-g1",
+        "number": 1,
+        "fakerChampion": "Galio",
+        "duration": "39:53",
+        "winner": "JD Gaming",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Yagao",
+          "Hope",
+          "Missing"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=HcXmKXha_cc",
+          "startSeconds": 2494,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-semifinals-1-g2",
+        "number": 2,
+        "fakerChampion": "Ryze",
+        "duration": "34:00",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Yagao",
+          "Hope",
+          "Missing"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=ZGRyG-l8crY",
+          "startSeconds": 153,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-semifinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Ryze",
+        "duration": "30:54",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Yagao",
+          "Hope",
+          "Missing"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=K4U90V6KMzU",
+          "startSeconds": 186,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-semifinals-1-g4",
+        "number": 4,
+        "fakerChampion": "Azir",
+        "duration": "24:54",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "369",
+          "Kanavi",
+          "Yagao",
+          "Hope",
+          "Missing"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=oXEqSJWy2vA",
+          "startSeconds": 64,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-quarterfinals-2",
+    "year": 2022,
+    "date": "2022-10-21",
+    "stage": "Quarterfinal",
+    "team": "T1",
+    "opponent": "Royal Never Give Up",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-quarterfinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Viktor",
+        "duration": "38:09",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Breathe",
+          "Wei",
+          "Xiaohu",
+          "GALA",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=EEXGp0ox3Dw",
+          "startSeconds": 2211,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-quarterfinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Akali",
+        "duration": "42:00",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Breathe",
+          "Wei",
+          "Xiaohu",
+          "GALA",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=42A7RWt6tqA",
+          "startSeconds": 281,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2022-quarterfinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Akali",
+        "duration": "26:33",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Breathe",
+          "Wei",
+          "Xiaohu",
+          "GALA",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=pnC1PeWGfFM",
+          "startSeconds": 70,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-day-5-6",
+    "year": 2022,
+    "date": "2022-10-13",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-day-5-6-g1",
+        "number": 1,
+        "fakerChampion": "Viktor",
+        "duration": "28:14",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "JieJie",
+          "Scout",
+          "Viper",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=BGP-O8ZAfHQ",
+          "startSeconds": 465,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-day-5-5",
+    "year": 2022,
+    "date": "2022-10-13",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-day-5-5-g1",
+        "number": 1,
+        "fakerChampion": "Sylas",
+        "duration": "23:19",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Fudge",
+          "Blaber",
+          "Jensen",
+          "Berserker",
+          "Zven"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=SARJCyhnbic",
+          "startSeconds": 70,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-day-5-2",
+    "year": 2022,
+    "date": "2022-10-13",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "Fnatic",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-day-5-2-g1",
+        "number": 1,
+        "fakerChampion": "Sylas",
+        "duration": "29:07",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Wunder",
+          "Razork",
+          "Humanoid",
+          "Upset",
+          "Hylissang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=VqXZPU0l-W0",
+          "startSeconds": 225,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-day-3-4",
+    "year": 2022,
+    "date": "2022-10-09",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-day-3-4-g1",
+        "number": 1,
+        "fakerChampion": "Lissandra",
+        "duration": "25:00",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Fudge",
+          "Blaber",
+          "Jensen",
+          "Berserker",
+          "Zven"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=D3AaDVj0i9o",
+          "startSeconds": 722,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-day-2-3",
+    "year": 2022,
+    "date": "2022-10-08",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "Fnatic",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-day-2-3-g1",
+        "number": 1,
+        "fakerChampion": "Akali",
+        "duration": "29:14",
+        "winner": "Fnatic",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Wunder",
+          "Razork",
+          "Humanoid",
+          "Upset",
+          "Hylissang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=O18M9kaI1Y0",
+          "startSeconds": 833,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2022-day-1-5",
+    "year": 2022,
+    "date": "2022-10-07",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Hulu Theater at Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2022-day-1-5-g1",
+        "number": 1,
+        "fakerChampion": "Akali",
+        "duration": "22:52",
+        "winner": "T1",
+        "teamRoster": [
+          "Zeus",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "JieJie",
+          "Scout",
+          "Viper",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=2ct1xOanUOs",
+          "startSeconds": 900,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-semifinals-1",
+    "year": 2021,
+    "date": "2021-10-30",
+    "stage": "Semifinal",
+    "team": "T1",
+    "opponent": "DWG KIA",
+    "score": [
+      2,
+      3
+    ],
+    "bestOf": 5,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-semifinals-1-g1",
+        "number": 1,
+        "fakerChampion": "Ryze",
+        "duration": "29:03",
+        "winner": "DWG KIA",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Khan",
+          "Canyon",
+          "ShowMaker",
+          "Ghost",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=BqTv7F61yUM",
+          "startSeconds": 194,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2021-semifinals-1-g2",
+        "number": 2,
+        "fakerChampion": "Lissandra",
+        "duration": "37:11",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Khan",
+          "Canyon",
+          "ShowMaker",
+          "Ghost",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=NBogGocpQfI",
+          "startSeconds": 86,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2021-semifinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Ryze",
+        "duration": "37:47",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Khan",
+          "Canyon",
+          "ShowMaker",
+          "Ghost",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=3osKEIuuIsw",
+          "startSeconds": 77,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2021-semifinals-1-g4",
+        "number": 4,
+        "fakerChampion": "Ryze",
+        "duration": "30:09",
+        "winner": "DWG KIA",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Khan",
+          "Canyon",
+          "ShowMaker",
+          "Ghost",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=aSqdDanOvnw",
+          "startSeconds": 31,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2021-semifinals-1-g5",
+        "number": 5,
+        "fakerChampion": "Azir",
+        "duration": "36:01",
+        "winner": "DWG KIA",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Khan",
+          "Canyon",
+          "ShowMaker",
+          "Ghost",
+          "BeryL"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=JQ6GRDEfk0M",
+          "startSeconds": 55,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-quarterfinals-1",
+    "year": 2021,
+    "date": "2021-10-22",
+    "stage": "Quarterfinal",
+    "team": "T1",
+    "opponent": "Hanwha Life Esports",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-quarterfinals-1-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "33:14",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Morgan",
+          "Willer",
+          "Chovy",
+          "Deft",
+          "Vsta"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=ijefFPZWxRw",
+          "startSeconds": 976,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2021-quarterfinals-1-g2",
+        "number": 2,
+        "fakerChampion": "Lissandra",
+        "duration": "29:49",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Morgan",
+          "Willer",
+          "Chovy",
+          "Deft",
+          "Vsta"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=OXRKh8P261g",
+          "startSeconds": 52,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2021-quarterfinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Lissandra",
+        "duration": "30:05",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Morgan",
+          "Willer",
+          "Chovy",
+          "Deft",
+          "Vsta"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=SKe2cM_PQBI",
+          "startSeconds": 10,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-day-5-5",
+    "year": 2021,
+    "date": "2021-10-16",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "DetonatioN FocusMe",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-day-5-5-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "27:02",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Evi",
+          "Steal",
+          "Aria",
+          "Yutapon",
+          "Gaeng"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=F-zxUATNIS8",
+          "startSeconds": 140,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-day-5-3",
+    "year": 2021,
+    "date": "2021-10-16",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-day-5-3-g1",
+        "number": 1,
+        "fakerChampion": "Twisted Fate",
+        "duration": "25:50",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "JieJie",
+          "Scout",
+          "Viper",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=wbneeIrAm0w",
+          "startSeconds": 339,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-day-5-2",
+    "year": 2021,
+    "date": "2021-10-16",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "100 Thieves",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-day-5-2-g1",
+        "number": 1,
+        "fakerChampion": "Zoe",
+        "duration": "31:46",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Ssumday",
+          "Closer",
+          "Abbedagge",
+          "FBI",
+          "huhi"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=O31acNWuq84",
+          "startSeconds": 373,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-day-3-8",
+    "year": 2021,
+    "date": "2021-10-13",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "100 Thieves",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-day-3-8-g1",
+        "number": 1,
+        "fakerChampion": "Twisted Fate",
+        "duration": "29:50",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Ssumday",
+          "Closer",
+          "Abbedagge",
+          "FBI",
+          "huhi"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=0DU2zqTbjmw",
+          "startSeconds": 314,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-day-2-1",
+    "year": 2021,
+    "date": "2021-10-12",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-day-2-1-g1",
+        "number": 1,
+        "fakerChampion": "Twisted Fate",
+        "duration": "36:49",
+        "winner": "EDward Gaming",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Flandre",
+          "JieJie",
+          "Scout",
+          "Viper",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=asOCUCOriLo",
+          "startSeconds": 12,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2021-day-1-5",
+    "year": 2021,
+    "date": "2021-10-11",
+    "stage": "Group stage",
+    "team": "T1",
+    "opponent": "DetonatioN FocusMe",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Laugardalshöll, Hall A",
+    "city": "Reykjavík",
+    "games": [
+      {
+        "id": "2021-day-1-5-g1",
+        "number": 1,
+        "fakerChampion": "Azir",
+        "duration": "19:53",
+        "winner": "T1",
+        "teamRoster": [
+          "Canna",
+          "Oner",
+          "Faker",
+          "Gumayusi",
+          "Keria"
+        ],
+        "opponentRoster": [
+          "Evi",
+          "Steal",
+          "Aria",
+          "Yutapon",
+          "Gaeng"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=i3-G-ANs8YQ",
+          "startSeconds": 682,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-semifinals-2",
+    "year": 2019,
+    "date": "2019-11-03",
+    "stage": "Semifinal",
+    "team": "SK Telecom T1",
+    "opponent": "G2 Esports",
+    "score": [
+      1,
+      3
+    ],
+    "bestOf": 5,
+    "venue": "Palacio Vistalegre",
+    "city": "Madrid",
+    "games": [
+      {
+        "id": "2019-semifinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Neeko",
+        "duration": "34:33",
+        "winner": "G2 Esports",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Wunder",
+          "Jankos",
+          "Caps",
+          "Perkz",
+          "Mikyx"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=zDUkrxbQj1s",
+          "startSeconds": 554,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2019-semifinals-2-g2",
+        "number": 2,
+        "fakerChampion": "LeBlanc",
+        "duration": "35:59",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Wunder",
+          "Jankos",
+          "Caps",
+          "Perkz",
+          "Mikyx"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=rmBP2cGHcLA",
+          "startSeconds": 47,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2019-semifinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Ryze",
+        "duration": "33:40",
+        "winner": "G2 Esports",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Wunder",
+          "Jankos",
+          "Caps",
+          "Perkz",
+          "Mikyx"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=KYvFj4n5MQ4",
+          "startSeconds": 123,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2019-semifinals-2-g4",
+        "number": 4,
+        "fakerChampion": "Qiyana",
+        "duration": "36:01",
+        "winner": "G2 Esports",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Mata"
+        ],
+        "opponentRoster": [
+          "Wunder",
+          "Jankos",
+          "Caps",
+          "Perkz",
+          "Mikyx"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=NoBMeeH2Dgc",
+          "startSeconds": 452,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-quarterfinals-3",
+    "year": 2019,
+    "date": "2019-10-27",
+    "stage": "Quarterfinal",
+    "team": "SK Telecom T1",
+    "opponent": "Splyce",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "Palacio Vistalegre",
+    "city": "Madrid",
+    "games": [
+      {
+        "id": "2019-quarterfinals-3-g1",
+        "number": 1,
+        "fakerChampion": "Lissandra",
+        "duration": "29:09",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Vizicsacsi",
+          "Xerxe",
+          "Humanoid",
+          "Kobbe",
+          "Norskeren"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=8r46muJKOT0",
+          "startSeconds": 588,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2019-quarterfinals-3-g2",
+        "number": 2,
+        "fakerChampion": "Tristana",
+        "duration": "27:28",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Vizicsacsi",
+          "Xerxe",
+          "Humanoid",
+          "Kobbe",
+          "Norskeren"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=rH_XMkdhH8I",
+          "startSeconds": 56,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2019-quarterfinals-3-g3",
+        "number": 3,
+        "fakerChampion": "Azir",
+        "duration": "31:49",
+        "winner": "Splyce",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Mata"
+        ],
+        "opponentRoster": [
+          "Vizicsacsi",
+          "Xerxe",
+          "Humanoid",
+          "Kobbe",
+          "Norskeren"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=75p3zTi0vzo",
+          "startSeconds": 410,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      },
+      {
+        "id": "2019-quarterfinals-3-g4",
+        "number": 4,
+        "fakerChampion": "Ryze",
+        "duration": "31:54",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Vizicsacsi",
+          "Xerxe",
+          "Humanoid",
+          "Kobbe",
+          "Norskeren"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=4TGkgmoX1Q8",
+          "startSeconds": 28,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-day-7-5",
+    "year": 2019,
+    "date": "2019-10-19",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Clutch Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Verti Music Hall",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2019-day-7-5-g1",
+        "number": 1,
+        "fakerChampion": "Camille",
+        "duration": "33:06",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Huni",
+          "Lira",
+          "Damonte",
+          "Cody Sun",
+          "Vulcan"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=3gW4qd4OCT0",
+          "startSeconds": 482,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-day-7-3",
+    "year": 2019,
+    "date": "2019-10-19",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Fnatic",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Verti Music Hall",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2019-day-7-3-g1",
+        "number": 1,
+        "fakerChampion": "Akali",
+        "duration": "26:57",
+        "winner": "Fnatic",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Bwipo",
+          "Broxah",
+          "Nemesis",
+          "Rekkles",
+          "Hylissang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Nywln6gYNNo",
+          "startSeconds": 98,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-day-7-1",
+    "year": 2019,
+    "date": "2019-10-19",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Royal Never Give Up",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Verti Music Hall",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2019-day-7-1-g1",
+        "number": 1,
+        "fakerChampion": "Ryze",
+        "duration": "35:30",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Langx",
+          "Karsa",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=3Nc7b2kIps4",
+          "startSeconds": 442,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-day-4-2",
+    "year": 2019,
+    "date": "2019-10-15",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Clutch Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Verti Music Hall",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2019-day-4-2-g1",
+        "number": 1,
+        "fakerChampion": "Akali",
+        "duration": "26:10",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Huni",
+          "Lira",
+          "Damonte",
+          "Cody Sun",
+          "Vulcan"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=pK7w2RiFegA",
+          "startSeconds": 125,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-day-2-1",
+    "year": 2019,
+    "date": "2019-10-13",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Royal Never Give Up",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Verti Music Hall",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2019-day-2-1-g1",
+        "number": 1,
+        "fakerChampion": "Twisted Fate",
+        "duration": "42:44",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Langx",
+          "Karsa",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=NX46e58GCMo",
+          "startSeconds": 318,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2019-day-1-1",
+    "year": 2019,
+    "date": "2019-10-12",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Fnatic",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Verti Music Hall",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2019-day-1-1-g1",
+        "number": 1,
+        "fakerChampion": "Tristana",
+        "duration": "35:43",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Khan",
+          "Clid",
+          "Faker",
+          "Teddy",
+          "Effort"
+        ],
+        "opponentRoster": [
+          "Bwipo",
+          "Broxah",
+          "Nemesis",
+          "Rekkles",
+          "Hylissang"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=4bUZPrRXeZc",
+          "startSeconds": 868,
+          "endSeconds": null,
+          "channel": "LoL Esports VODs and Highlights"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-finals-1",
+    "year": 2017,
+    "date": "2017-11-04",
+    "stage": "Final",
+    "team": "SK Telecom T1",
+    "opponent": "Samsung Galaxy",
+    "score": [
+      0,
+      3
+    ],
+    "bestOf": 5,
+    "venue": "Beijing National Stadium",
+    "city": "Beijing",
+    "games": [
+      {
+        "id": "2017-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Cassiopeia",
+        "duration": "37:23",
+        "winner": "Samsung Galaxy",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=yTzV-XaBlYM",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Ryze",
+        "duration": "34:39",
+        "winner": "Samsung Galaxy",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=P2QDvh3g2pg",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Karma",
+        "duration": "40:21",
+        "winner": "Samsung Galaxy",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=REFARlys_6A",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-semifinals-1",
+    "year": 2017,
+    "date": "2017-10-28",
+    "stage": "Semifinal",
+    "team": "SK Telecom T1",
+    "opponent": "Royal Never Give Up",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Shanghai Oriental Sports Center",
+    "city": "Shanghai",
+    "games": [
+      {
+        "id": "2017-semifinals-1-g1",
+        "number": 1,
+        "fakerChampion": "Galio",
+        "duration": "38:43",
+        "winner": "Royal Never Give Up",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Letme",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=uYAvQCZdvyI",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-semifinals-1-g2",
+        "number": 2,
+        "fakerChampion": "Galio",
+        "duration": "30:46",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Letme",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=v0xfYlb1wm8",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-semifinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Galio",
+        "duration": "23:25",
+        "winner": "Royal Never Give Up",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Letme",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=sZGSjVwhYjY",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-semifinals-1-g4",
+        "number": 4,
+        "fakerChampion": "Galio",
+        "duration": "32:47",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Letme",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=_hVngUMavDs",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-semifinals-1-g5",
+        "number": 5,
+        "fakerChampion": "Galio",
+        "duration": "41:03",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Letme",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Ming"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=J5YGZQztPCw",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-quarterfinals-2",
+    "year": 2017,
+    "date": "2017-10-20",
+    "stage": "Quarterfinal",
+    "team": "SK Telecom T1",
+    "opponent": "Misfits Gaming",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Guangzhou Gymnasium",
+    "city": "Guangzhou",
+    "games": [
+      {
+        "id": "2017-quarterfinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Galio",
+        "duration": "25:16",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Alphari",
+          "Maxlore",
+          "PowerOfEvil",
+          "Hans Sama",
+          "IgNar"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=95J62gexZT8",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-quarterfinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Corki",
+        "duration": "26:16",
+        "winner": "Misfits Gaming",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Alphari",
+          "Maxlore",
+          "PowerOfEvil",
+          "Hans Sama",
+          "IgNar"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=t7w0Zux4qoE",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-quarterfinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Taliyah",
+        "duration": "40:38",
+        "winner": "Misfits Gaming",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Alphari",
+          "Maxlore",
+          "PowerOfEvil",
+          "Hans Sama",
+          "IgNar"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=0Bng34V3KRs",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-quarterfinals-2-g4",
+        "number": 4,
+        "fakerChampion": "Ryze",
+        "duration": "37:27",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Alphari",
+          "Maxlore",
+          "PowerOfEvil",
+          "Hans Sama",
+          "IgNar"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=X3FkjXfRqG4",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2017-quarterfinals-2-g5",
+        "number": 5,
+        "fakerChampion": "Taliyah",
+        "duration": "37:47",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Alphari",
+          "Maxlore",
+          "PowerOfEvil",
+          "Hans Sama",
+          "IgNar"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=eH-wfiOeaXQ",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-day-8-6",
+    "year": 2017,
+    "date": "2017-10-15",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Wuhan Sports Center Gymnasium",
+    "city": "Wuhan",
+    "games": [
+      {
+        "id": "2017-day-8-6-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "38:20",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Mouse",
+          "Clearlove7",
+          "Scout",
+          "iBoy",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=fmuwcJeY0BQ",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-day-8-4",
+    "year": 2017,
+    "date": "2017-10-15",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Wuhan Sports Center Gymnasium",
+    "city": "Wuhan",
+    "games": [
+      {
+        "id": "2017-day-8-4-g1",
+        "number": 1,
+        "fakerChampion": "Fizz",
+        "duration": "39:03",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Impact",
+          "Contractz",
+          "Jensen",
+          "Sneaky",
+          "Smoothie"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=pisTaTvI8Ro",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-day-8-1",
+    "year": 2017,
+    "date": "2017-10-15",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "ahq eSports Club",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Wuhan Sports Center Gymnasium",
+    "city": "Wuhan",
+    "games": [
+      {
+        "id": "2017-day-8-1-g1",
+        "number": 1,
+        "fakerChampion": "Kassadin",
+        "duration": "37:35",
+        "winner": "ahq eSports Club",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Ziv",
+          "Mountain",
+          "Westdoor",
+          "AN",
+          "Albis"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=3ZzrmWQYJWA",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-day-3-5",
+    "year": 2017,
+    "date": "2017-10-07",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "ahq eSports Club",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Wuhan Sports Center Gymnasium",
+    "city": "Wuhan",
+    "games": [
+      {
+        "id": "2017-day-3-5-g1",
+        "number": 1,
+        "fakerChampion": "Fizz",
+        "duration": "39:22",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Ziv",
+          "Mountain",
+          "Chawy",
+          "AN",
+          "Albis"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=_HYu1AJmZ0I",
+          "startSeconds": 42,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-day-2-6",
+    "year": 2017,
+    "date": "2017-10-06",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Wuhan Sports Center Gymnasium",
+    "city": "Wuhan",
+    "games": [
+      {
+        "id": "2017-day-2-6-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "44:19",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Mouse",
+          "Clearlove7",
+          "Scout",
+          "iBoy",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Kuszgwi1Eno",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2017-day-1-5",
+    "year": 2017,
+    "date": "2017-10-05",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Wuhan Sports Center Gymnasium",
+    "city": "Wuhan",
+    "games": [
+      {
+        "id": "2017-day-1-5-g1",
+        "number": 1,
+        "fakerChampion": "Cassiopeia",
+        "duration": "26:48",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Huni",
+          "Peanut",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Impact",
+          "Contractz",
+          "Jensen",
+          "Sneaky",
+          "Smoothie"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=o6iP_hwSvOw",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-finals-1",
+    "year": 2016,
+    "date": "2016-10-29",
+    "stage": "Final",
+    "team": "SK Telecom T1",
+    "opponent": "Samsung Galaxy",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Staples Center",
+    "city": "Los Angeles",
+    "games": [
+      {
+        "id": "2016-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "54:41",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=WWH7N5Tzv1g",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Ryze",
+        "duration": "31:26",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=N_lKU4aIqAw",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Orianna",
+        "duration": "71:20",
+        "winner": "Samsung Galaxy",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=WAybE0ZmtPU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-finals-1-g4",
+        "number": 4,
+        "fakerChampion": "Orianna",
+        "duration": "46:01",
+        "winner": "Samsung Galaxy",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=z9pGzAgi9mU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-finals-1-g5",
+        "number": 5,
+        "fakerChampion": "Viktor",
+        "duration": "49:11",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "CuVee",
+          "Ambition",
+          "Crown",
+          "Ruler",
+          "CoreJJ"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=ODorFeOW540",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-semifinals-1",
+    "year": 2016,
+    "date": "2016-10-21",
+    "stage": "Semifinal",
+    "team": "SK Telecom T1",
+    "opponent": "ROX Tigers",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Madison Square Garden",
+    "city": "New York",
+    "games": [
+      {
+        "id": "2016-semifinals-1-g1",
+        "number": 1,
+        "fakerChampion": "Orianna",
+        "duration": "43:36",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Peanut",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=ZEBPbr3cWRI",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-semifinals-1-g2",
+        "number": 2,
+        "fakerChampion": "Viktor",
+        "duration": "33:22",
+        "winner": "ROX Tigers",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Peanut",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=tWr4EJs59Ys",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-semifinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Orianna",
+        "duration": "39:20",
+        "winner": "ROX Tigers",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Peanut",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=KyzRjTC_9vs",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-semifinals-1-g4",
+        "number": 4,
+        "fakerChampion": "Zilean",
+        "duration": "42:57",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Peanut",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=FsOcIlixJbE",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-semifinals-1-g5",
+        "number": 5,
+        "fakerChampion": "Orianna",
+        "duration": "42:28",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Peanut",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=M3Nc__Bfnl0",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-quarterfinals-2",
+    "year": 2016,
+    "date": "2016-10-14",
+    "stage": "Quarterfinal",
+    "team": "SK Telecom T1",
+    "opponent": "Royal Never Give Up",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "Chicago Theatre",
+    "city": "Chicago",
+    "games": [
+      {
+        "id": "2016-quarterfinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Viktor",
+        "duration": "47:00",
+        "winner": "Royal Never Give Up",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Looper",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Mata"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=LaOsXrBYUO0",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-quarterfinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Varus",
+        "duration": "43:06",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Looper",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Mata"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Ood5YbxEyXs",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-quarterfinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Syndra",
+        "duration": "30:12",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Looper",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Mata"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=OZbJOxq_Tss",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2016-quarterfinals-2-g4",
+        "number": 4,
+        "fakerChampion": "Malzahar",
+        "duration": "30:43",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Looper",
+          "Mlxg",
+          "Xiaohu",
+          "Uzi",
+          "Mata"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=-NrkFhSCspY",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-day-8-6",
+    "year": 2016,
+    "date": "2016-10-09",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Flash Wolves",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2016-day-8-6-g1",
+        "number": 1,
+        "fakerChampion": "Lissandra",
+        "duration": "39:51",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "MMD",
+          "Karsa",
+          "Maple",
+          "NL",
+          "SwordArt"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=JYMXOIkKP5s",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-day-8-4",
+    "year": 2016,
+    "date": "2016-10-09",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "I May",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2016-day-8-4-g1",
+        "number": 1,
+        "fakerChampion": "Varus",
+        "duration": "45:27",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "AmazingJ",
+          "Avoidless",
+          "Athena",
+          "Jinjiao",
+          "Road"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=MP6kO4GB1XE",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-day-8-2",
+    "year": 2016,
+    "date": "2016-10-09",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2016-day-8-2-g1",
+        "number": 1,
+        "fakerChampion": "Viktor",
+        "duration": "50:10",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Impact",
+          "Meteos",
+          "Jensen",
+          "Sneaky",
+          "Smoothie"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=sB3qbZm-nYo",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-day-4-5",
+    "year": 2016,
+    "date": "2016-10-02",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Flash Wolves",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2016-day-4-5-g1",
+        "number": 1,
+        "fakerChampion": "Cassiopeia",
+        "duration": "41:36",
+        "winner": "Flash Wolves",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "MMD",
+          "Karsa",
+          "Maple",
+          "NL",
+          "SwordArt"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=JLIf680FLng",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-day-3-4",
+    "year": 2016,
+    "date": "2016-10-01",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "I May",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2016-day-3-4-g1",
+        "number": 1,
+        "fakerChampion": "Cassiopeia",
+        "duration": "31:53",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Blank",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "AmazingJ",
+          "Avoidless",
+          "BaeMe",
+          "Jinjiao",
+          "Road"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Y8Ol20BozSY",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2016-day-2-1",
+    "year": 2016,
+    "date": "2016-09-30",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Cloud9",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Bill Graham Civic Auditorium",
+    "city": "San Francisco",
+    "games": [
+      {
+        "id": "2016-day-2-1-g1",
+        "number": 1,
+        "fakerChampion": "Syndra",
+        "duration": "34:10",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Duke",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Impact",
+          "Meteos",
+          "Jensen",
+          "Sneaky",
+          "Smoothie"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=sgJ_fHWM55g",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-finals-1",
+    "year": 2015,
+    "date": "2015-10-31",
+    "stage": "Final",
+    "team": "SK Telecom T1",
+    "opponent": "KOO Tigers",
+    "score": [
+      3,
+      1
+    ],
+    "bestOf": 5,
+    "venue": "Mercedes-Benz Arena",
+    "city": "Berlin",
+    "games": [
+      {
+        "id": "2015-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Kassadin",
+        "duration": "42:41",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Hojin",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=xZxEWZuCaYY",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2015-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Lulu",
+        "duration": "38:15",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Hojin",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=IFwQ6Vbzrng",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2015-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Lulu",
+        "duration": "37:50",
+        "winner": "KOO Tigers",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Hojin",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=wZkBTvFTJqQ",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2015-finals-1-g4",
+        "number": 4,
+        "fakerChampion": "Ryze",
+        "duration": "34:34",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Smeb",
+          "Hojin",
+          "Kuro",
+          "PraY",
+          "GorillA"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=KOeVoTpeZH4",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-semifinals-1",
+    "year": 2015,
+    "date": "2015-10-24",
+    "stage": "Semifinal",
+    "team": "SK Telecom T1",
+    "opponent": "Origen",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Brussels Expo",
+    "city": "Brussels",
+    "games": [
+      {
+        "id": "2015-semifinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Ryze",
+        "duration": "25:58",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Soaz",
+          "Amazing",
+          "xPeke",
+          "Niels",
+          "Mithy"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=cwSNVTj4yBo",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-quarterfinals-2",
+    "year": 2015,
+    "date": "2015-10-16",
+    "stage": "Quarterfinal",
+    "team": "SK Telecom T1",
+    "opponent": "ahq eSports Club",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "SSE Arena, Wembley",
+    "city": "London",
+    "games": [
+      {
+        "id": "2015-quarterfinals-2-g1",
+        "number": 1,
+        "fakerChampion": "Lulu",
+        "duration": "34:14",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Ziv",
+          "Mountain",
+          "Westdoor",
+          "AN",
+          "Albis"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=m4fMfaTTqgE",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2015-quarterfinals-2-g2",
+        "number": 2,
+        "fakerChampion": "Ryze",
+        "duration": "27:27",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Ziv",
+          "Mountain",
+          "Westdoor",
+          "AN",
+          "Albis"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=RLVQQNyclnM",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2015-quarterfinals-2-g3",
+        "number": 3,
+        "fakerChampion": "Kassadin",
+        "duration": "43:30",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Ziv",
+          "Mountain",
+          "Westdoor",
+          "AN",
+          "Albis"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=XGze1cFojKw",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-day-6-1",
+    "year": 2015,
+    "date": "2015-10-09",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Le Dock Pullman",
+    "city": "Paris",
+    "games": [
+      {
+        "id": "2015-day-6-1-g1",
+        "number": 1,
+        "fakerChampion": "Ryze",
+        "duration": "23:38",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "AmazingJ",
+          "Clearlove",
+          "PawN",
+          "Deft",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=g-A2LzjEnhU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-day-3-1",
+    "year": 2015,
+    "date": "2015-10-03",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "EDward Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Le Dock Pullman",
+    "city": "Paris",
+    "games": [
+      {
+        "id": "2015-day-3-1-g1",
+        "number": 1,
+        "fakerChampion": "Ryze",
+        "duration": "35:09",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "AmazingJ",
+          "Clearlove",
+          "PawN",
+          "Deft",
+          "Meiko"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=jtSR95dLeTA",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-day-2-3",
+    "year": 2015,
+    "date": "2015-10-02",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Bangkok Titans",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Le Dock Pullman",
+    "city": "Paris",
+    "games": [
+      {
+        "id": "2015-day-2-3-g1",
+        "number": 1,
+        "fakerChampion": "Olaf",
+        "duration": "28:03",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "WarL0cK",
+          "007x",
+          "G4",
+          "Lloyd",
+          "Moss"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=O2sKKGGgnfQ",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2015-day-1-3",
+    "year": 2015,
+    "date": "2015-10-01",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "H2k-Gaming",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Le Dock Pullman",
+    "city": "Paris",
+    "games": [
+      {
+        "id": "2015-day-1-3-g1",
+        "number": 1,
+        "fakerChampion": "Azir",
+        "duration": "31:12",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "MaRin",
+          "Bengi",
+          "Faker",
+          "Bang",
+          "Wolf"
+        ],
+        "opponentRoster": [
+          "Odoamne",
+          "loulex",
+          "Ryu",
+          "Hjarnan",
+          "kaSing"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=c0Xk7wgsMK4",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-finals-1",
+    "year": 2013,
+    "date": "2013-10-04",
+    "stage": "Final",
+    "team": "SK Telecom T1",
+    "opponent": "Royal Club",
+    "score": [
+      3,
+      0
+    ],
+    "bestOf": 5,
+    "venue": "Staples Center",
+    "city": "Los Angeles",
+    "games": [
+      {
+        "id": "2013-finals-1-g1",
+        "number": 1,
+        "fakerChampion": "Gragas",
+        "duration": "30:11",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "GoDlike",
+          "Lucky",
+          "Wh1t3zZ",
+          "Uzi",
+          "Tabe"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=CqLJ5vAHVg4",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-finals-1-g2",
+        "number": 2,
+        "fakerChampion": "Zed",
+        "duration": "38:27",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "GoDlike",
+          "Lucky",
+          "Wh1t3zZ",
+          "Uzi",
+          "Tabe"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=KkJ024WD0JU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-finals-1-g3",
+        "number": 3,
+        "fakerChampion": "Gragas",
+        "duration": "20:48",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "GoDlike",
+          "Lucky",
+          "Wh1t3zZ",
+          "Uzi",
+          "Tabe"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=YmbjA8d_6r4",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-semifinals-1",
+    "year": 2013,
+    "date": "2013-09-27",
+    "stage": "Semifinal",
+    "team": "SK Telecom T1",
+    "opponent": "NaJin Black Sword",
+    "score": [
+      3,
+      2
+    ],
+    "bestOf": 5,
+    "venue": "Galen Center",
+    "city": "Los Angeles",
+    "games": [
+      {
+        "id": "2013-semifinals-1-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "47:51",
+        "winner": "NaJin Black Sword",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Expession",
+          "Watch",
+          "Nagne",
+          "PraY",
+          "Cain"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Ap1glZh1S2M",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-semifinals-1-g2",
+        "number": 2,
+        "fakerChampion": "Orianna",
+        "duration": "29:57",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Expession",
+          "Watch",
+          "Nagne",
+          "PraY",
+          "Cain"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=mYs-9u-fjg0",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-semifinals-1-g3",
+        "number": 3,
+        "fakerChampion": "Ahri",
+        "duration": "38:41",
+        "winner": "NaJin Black Sword",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Expession",
+          "Watch",
+          "Nagne",
+          "PraY",
+          "Cain"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=2KwDWr1Q8JY",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-semifinals-1-g4",
+        "number": 4,
+        "fakerChampion": "Orianna",
+        "duration": "22:50",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Expession",
+          "Watch",
+          "Nagne",
+          "PraY",
+          "Cain"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=oEpIDSqQhzw",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-semifinals-1-g5",
+        "number": 5,
+        "fakerChampion": "Orianna",
+        "duration": "27:05",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Expession",
+          "Watch",
+          "Nagne",
+          "PraY",
+          "Cain"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=nyyOkUQZ9KU",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-quarterfinals-3",
+    "year": 2013,
+    "date": "2013-09-24",
+    "stage": "Quarterfinal",
+    "team": "SK Telecom T1",
+    "opponent": "Gamania Bears",
+    "score": [
+      2,
+      0
+    ],
+    "bestOf": 3,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-quarterfinals-3-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "33:10",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Steak",
+          "Winds",
+          "Maple",
+          "NL",
+          "SwordArt"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=lPCLWkaVGwA",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      },
+      {
+        "id": "2013-quarterfinals-3-g2",
+        "number": 2,
+        "fakerChampion": "Lissandra",
+        "duration": "27:04",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Steak",
+          "Winds",
+          "Maple",
+          "NL",
+          "SwordArt"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=vpCZsqxr3zg",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-6-11",
+    "year": 2013,
+    "date": "2013-09-21",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Oh My God",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-6-11-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "23:29",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Gogoing",
+          "LoveLin",
+          "Cool",
+          "San",
+          "Bigpomelo"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=zSTkFljfIas",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-6-8",
+    "year": 2013,
+    "date": "2013-09-21",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "GamingGear.eu",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-6-8-g1",
+        "number": 1,
+        "fakerChampion": "Gragas",
+        "duration": "26:06",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Nbs",
+          "Alunir",
+          "Mazzerin",
+          "DeadlyBrother",
+          "Inspirro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=fMiOrQGuIBg",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-5-3",
+    "year": 2013,
+    "date": "2013-09-20",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "TSM",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-5-3-g1",
+        "number": 1,
+        "fakerChampion": "Riven",
+        "duration": "34:54",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Dyrus",
+          "TheOddOne",
+          "Reginald",
+          "WildTurtle",
+          "Xpecial"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=8CPchlOoWCs",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-5-1",
+    "year": 2013,
+    "date": "2013-09-20",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Lemondogs",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-5-1-g1",
+        "number": 1,
+        "fakerChampion": "Riven",
+        "duration": "28:44",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Zorozero",
+          "Dexter",
+          "Nukeduck",
+          "Tabzz",
+          "Mithy"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=MCK617_6Q3Q",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-3-5",
+    "year": 2013,
+    "date": "2013-09-17",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "TSM",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-3-5-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "34:16",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Dyrus",
+          "TheOddOne",
+          "Reginald",
+          "WildTurtle",
+          "Xpecial"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=JzE70PBrmik",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-3-2",
+    "year": 2013,
+    "date": "2013-09-17",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "GamingGear.eu",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-3-2-g1",
+        "number": 1,
+        "fakerChampion": "Fizz",
+        "duration": "29:37",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Nbs",
+          "Alunir",
+          "Mazzerin",
+          "DeadlyBrother",
+          "Inspirro"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=MS1smN02vzk",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-1-5",
+    "year": 2013,
+    "date": "2013-09-15",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Oh My God",
+    "score": [
+      0,
+      1
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-1-5-g1",
+        "number": 1,
+        "fakerChampion": "Gragas",
+        "duration": "40:03",
+        "winner": "Oh My God",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Gogoing",
+          "LoveLin",
+          "Cool",
+          "San",
+          "Bigpomelo"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=Zucx_JBeb5Q",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  },
+  {
+    "id": "2013-day-1-2",
+    "year": 2013,
+    "date": "2013-09-15",
+    "stage": "Group stage",
+    "team": "SK Telecom T1",
+    "opponent": "Lemondogs",
+    "score": [
+      1,
+      0
+    ],
+    "bestOf": 1,
+    "venue": "Culver Sound Studios",
+    "city": "Culver City",
+    "games": [
+      {
+        "id": "2013-day-1-2-g1",
+        "number": 1,
+        "fakerChampion": "Ahri",
+        "duration": "34:50",
+        "winner": "SK Telecom T1",
+        "teamRoster": [
+          "Impact",
+          "bengi",
+          "Faker",
+          "Piglet",
+          "PoohManDu"
+        ],
+        "opponentRoster": [
+          "Zorozero",
+          "Dexter",
+          "Nukeduck",
+          "Tabzz",
+          "Mithy"
+        ],
+        "youtubeReplay": {
+          "url": "https://www.youtube.com/watch?v=8Rujaibqrog",
+          "startSeconds": 0,
+          "endSeconds": null,
+          "channel": "LoL Esports"
+        }
+      }
+    ]
+  }
+]
