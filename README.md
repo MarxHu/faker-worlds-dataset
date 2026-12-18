@@ -8,6 +8,8 @@ Look up Faker's Worlds champion picks, game results, 5v5 rosters, venues, and of
 
 - [Interactive Spoiler-Free Replay Browser & Live Stream Hub](https://onlyfaker.com/matches/watch/)
 - [Year-by-Year Six Worlds Championships Breakdown](https://onlyfaker.com/story/worlds-year-by-year/)
+- [Faker vs. Chovy: Titles, Worlds Record & Career Comparison](https://onlyfaker.com/story/faker-vs-chovy/)
+- [Faker vs. Ruler: Four Series That Defined an Era (2016–2023)](https://onlyfaker.com/story/faker-vs-ruler/)
 - [Complete Honors, Medals & Records Archive](https://onlyfaker.com/honors/)
 - [All 10 Official Faker Skins (3D Models & Availability)](https://onlyfaker.com/story/faker-skins/)
 - [Faker Mouse Specs & LoL eDPI Converter](https://onlyfaker.com/story/faker-gear-razer/)
